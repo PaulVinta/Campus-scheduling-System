@@ -1,0 +1,7 @@
+{
+  "name": "Smart Campus Attendance System",
+  "description": "A digital platform for tracking student attendance using smart campus technology, featuring role-based dashboards, attendance marking, QR code scanning, and AI-powered reporting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
